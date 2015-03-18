@@ -26,8 +26,8 @@ The acquired EventLog appears.
 Date or not reversed, it will be capacity and error by a future date.
 
 
-![](https://github.com/ikageso/PCTime/wiki/images/e_err_001.JPG)
-![](https://github.com/ikageso/PCTime/wiki/images/e_err_002.JPG)
+![](https://github.com/ikageso/PCTime/wiki/images/e_err_001.png)
+![](https://github.com/ikageso/PCTime/wiki/images/e_err_002.png)
 
 
 If you click on the heading of the date, you can sort by date.
