@@ -7,8 +7,8 @@ Welcome to the PCTime wiki!
 After selecting the start and end dates, and then press the View button.
 
 
-![](https://github.com/ikageso/PCTime/wiki/images/e_002.JPG)
-![](https://github.com/ikageso/PCTime/wiki/images/e_003.JPG)
+<img src="https://github.com/ikageso/PCTime/wiki/images/e_002.JPG" width="40%" />
+<img src="https://github.com/ikageso/PCTime/wiki/images/e_003.JPG" width="40%" />
 
 
 When the specified time period is long it will take some time.
