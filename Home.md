@@ -1,3 +1,4 @@
+![](https://github.com/ikageso/PCTime/wiki/images/PCTime_Icon.png)
 Welcome to the PCTime wiki!
 
 
