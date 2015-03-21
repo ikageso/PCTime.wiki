@@ -27,8 +27,8 @@ The acquired EventLog appears.
 Error is displayed when you select a date in the future or start and end dates are reversed.
 
 
-<img src="https://github.com/ikageso/PCTime/wiki/images/e_err_001.png" width="40%" />
-<img src="https://github.com/ikageso/PCTime/wiki/images/e_err_002.png" width="40%" />
+<img src="https://github.com/ikageso/PCTime/wiki/images/e_err_001.JPG" width="40%" />
+<img src="https://github.com/ikageso/PCTime/wiki/images/e_err_002.JPG" width="40%" />
 
 
 If you click on the heading of the date, you can sort by date.
